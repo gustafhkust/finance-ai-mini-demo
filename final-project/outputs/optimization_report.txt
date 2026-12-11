@@ -1,0 +1,14 @@
+
+============================================================
+ LOAN OPTIMIZATION REPORT (Monthly Budget: 6,000 SEK)
+============================================================
+                 Strategy  Months to Payoff Total Interest (SEK)
+      Baseline (Minimums)               410           444,145.08
+Avalanche (High Interest)                68            84,581.05
+   Snowball (Low Balance)                68            85,411.26
+
+------------------------------------------------------------
+ KEY INSIGHTS:
+ * The Avalanche strategy saves 359,564.03 SEK and 342 months compared to Baseline.
+ * RECOMMENDATION: Use the Avalanche strategy. It mathematically beats Snowball by 830.21 SEK.
+============================================================

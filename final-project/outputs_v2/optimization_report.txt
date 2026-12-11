@@ -1,0 +1,14 @@
+
+================================================================
+ V2 EMPIRICAL LOAN OPTIMIZATION REPORT (Budget: 3,100.00 USD)
+================================================================
+                 Strategy  Months to Payoff Total Interest (USD)
+      Baseline (Minimums)                60            30,176.29
+Avalanche (High Interest)                32            14,700.16
+   Snowball (Low Balance)                33            19,774.85
+
+----------------------------------------------------------------
+ KEY INSIGHTS:
+ * Avalanche saves 15,476.13 USD and 28 months vs. Baseline.
+ * RECOMMENDATION: Avalanche mathematically beats Snowball by 5,074.69 USD.
+================================================================
